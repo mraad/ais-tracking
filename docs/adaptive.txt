@@ -1,0 +1,73 @@
+January 3: 8376 forecasts, 4339 moving
+Kalman: coverage 93.59%, moving 88.15%, slow 99.43%, mean radius 88.20 m, quantile loss 6.344 m
+Speed: coverage 94.71%, moving 93.82%, slow 95.67%, mean radius 65.30 m, quantile loss 4.320 m
+Spatial: coverage 94.35%, moving 93.59%, slow 95.17%, mean radius 57.06 m, quantile loss 3.983 m
+3655 matched reports
+Seed 42: median ESS 397.9 of 512
+Seed 43: median ESS 399.0 of 512
+Seed 44: median ESS 369.8 of 512
+Two fixes: median 15.56 m, mean 25.886 m, RMSE 40.24 m
+Kalman: median 15.11 m, mean 25.397 m, RMSE 39.81 m
+Route: median 13.95 m, mean 19.373 m, RMSE 29.62 m
+Half route: median 13.28 m, mean 20.055 m, RMSE 31.18 m
+Exact: median 13.45 m, mean 20.354 m, RMSE 31.67 m
+MPPI 42: median 13.51 m, mean 20.491 m, RMSE 32.05 m
+MPPI 43: median 13.49 m, mean 20.557 m, RMSE 32.09 m
+MPPI 44: median 13.42 m, mean 20.274 m, RMSE 31.66 m
+
+January 4: 4094 forecasts, 2144 moving
+Kalman: coverage 93.19%, moving 87.73%, slow 99.18%, mean radius 91.80 m, quantile loss 7.091 m
+Speed: coverage 93.67%, moving 93.89%, slow 93.44%, mean radius 66.72 m, quantile loss 5.082 m
+Spatial: coverage 92.06%, moving 91.98%, slow 92.15%, mean radius 57.31 m, quantile loss 4.731 m
+1701 matched reports
+Seed 42: median ESS 391.6 of 512
+Seed 43: median ESS 392.7 of 512
+Seed 44: median ESS 365.0 of 512
+Two fixes: median 18.84 m, mean 27.810 m, RMSE 41.04 m
+Kalman: median 18.12 m, mean 27.217 m, RMSE 40.21 m
+Route: median 15.09 m, mean 20.518 m, RMSE 30.79 m
+Half route: median 15.02 m, mean 21.046 m, RMSE 31.65 m
+Exact: median 15.27 m, mean 21.395 m, RMSE 32.11 m
+MPPI 42: median 15.23 m, mean 21.520 m, RMSE 32.45 m
+MPPI 43: median 15.23 m, mean 21.633 m, RMSE 32.60 m
+MPPI 44: median 15.11 m, mean 21.265 m, RMSE 32.07 m
+
+January 5: 4061 forecasts, 2741 moving
+Kalman: coverage 91.60%, moving 88.18%, slow 98.71%, mean radius 77.47 m, quantile loss 6.575 m
+Speed: coverage 93.72%, moving 94.31%, slow 92.50%, mean radius 72.39 m, quantile loss 5.158 m
+Spatial: coverage 92.17%, moving 92.56%, slow 91.36%, mean radius 60.62 m, quantile loss 4.700 m
+2331 matched reports
+Seed 42: median ESS 394.5 of 512
+Seed 43: median ESS 394.9 of 512
+Seed 44: median ESS 367.6 of 512
+Two fixes: median 15.69 m, mean 25.844 m, RMSE 41.17 m
+Kalman: median 15.15 m, mean 25.225 m, RMSE 40.42 m
+Route: median 14.07 m, mean 19.321 m, RMSE 29.64 m
+Half route: median 13.24 m, mean 19.798 m, RMSE 31.17 m
+Exact: median 13.44 m, mean 20.079 m, RMSE 31.69 m
+MPPI 42: median 13.50 m, mean 20.151 m, RMSE 31.84 m
+MPPI 43: median 13.45 m, mean 20.195 m, RMSE 32.02 m
+MPPI 44: median 13.31 m, mean 19.982 m, RMSE 31.54 m
+
+January 3–5: 16531 forecasts, 9224 moving
+Kalman: coverage 93.00%, moving 88.06%, slow 99.23%, mean radius 86.46 m, quantile loss 6.586 m
+Speed: coverage 94.21%, moving 93.98%, slow 94.50%, mean radius 67.39 m, quantile loss 4.715 m
+Spatial: coverage 93.25%, moving 92.91%, slow 93.68%, mean radius 57.99 m, quantile loss 4.344 m
+7687 matched reports
+Seed 42: median ESS 395.5 of 512
+Seed 43: median ESS 396.7 of 512
+Seed 44: median ESS 368.3 of 512
+T=0.01: exact 19.552 m, sampled mean range 19.666–19.715 m, median ESS 10.6
+T=0.1: exact 19.201 m, sampled mean range 19.282–19.355 m, median ESS 95.5
+T=1: exact 20.501 m, sampled mean range 20.405–20.686 m, median ESS 395.5
+T=10: exact 24.647 m, sampled mean range 24.497–24.737 m, median ESS 508.4
+All reports with Kalman fallback: uncorrected 20.356 m, corrected 17.503 m
+Two fixes: median 16.23 m, mean 26.299 m, RMSE 40.70 m
+Kalman: median 15.69 m, mean 25.748 m, RMSE 40.09 m
+Route: median 14.24 m, mean 19.611 m, RMSE 29.89 m
+Half route: median 13.77 m, mean 20.196 m, RMSE 31.28 m
+Exact: median 13.82 m, mean 20.501 m, RMSE 31.77 m
+MPPI 42: median 13.94 m, mean 20.616 m, RMSE 32.07 m
+MPPI 43: median 13.90 m, mean 20.686 m, RMSE 32.18 m
+MPPI 44: median 13.75 m, mean 20.405 m, RMSE 31.71 m
+568 common reports: Kalman 19.11 m, peer 27.63 m, route 16.17 m

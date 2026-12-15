@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New York Harbor · AIS replay</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1240px;background:#08151f;color:#edf6fb;font:15px/1.5 system-ui;font-variant-numeric:tabular-nums}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font-size:clamp(26px,4vw,39px);letter-spacing:-1.4px;margin:2px 0 16px}
+small,label,footer{color:#adc2cd;font-size:13px}b{font-size:22px;font-weight:550}strong{letter-spacing:2px;text-transform:uppercase;font-size:12px;color:#52dfc8}
+button,select{background:#193445;color:white;border:1px solid #395967;padding:9px 14px;border-radius:7px;font:inherit;cursor:pointer}
+main{display:grid;grid-template-columns:1.7fr 1fr;background:#102533;border:1px solid #294350;border-radius:14px;overflow:hidden}
+section{position:relative;background:#092030;overflow:hidden}aside{padding:24px}svg{display:block;width:100%}
+#map{height:100%;position:absolute}#key{position:absolute;top:14px;left:14px}
+#land{fill:#264453;stroke:#46616c;stroke-width:24}
+text{fill:#a1bdc9;font-size:750px;text-anchor:middle;letter-spacing:70px}
+.teal{color:#52dfc8}.gold{color:#ffc369}.pink{color:#ff91bc}
+#detail{background:#0a1c29;border-radius:9px;margin:14px 0}
+#plot{cursor:crosshair;margin:8px 0;background:#0a1c29}
+nav{padding:16px 0}input{flex:1;accent-color:#52dfc8;min-width:80px}footer{border-top:1px solid #274452;padding-top:12px}
+@media(max-width:760px){main{grid-template-columns:1fr}section{height:390px}aside{padding:16px}header{margin-bottom:10px}}
+</style>
+<header><div><strong>Historical AIS &nbsp; / &nbsp; 01 Jan 2023</strong><h1>New York Harbor</h1></div>
+<label>Track &nbsp; <select id="track"></select></label></header>
+<main>
+<section>
+<svg id="map" viewBox="-21400 -18000 42800 37500" aria-label="Historical track with north at top">
+<path id="land" d="LAND_PATH"/>
+<text x="-4800" y="6900">Staten Island</text><text x="12000" y="1200">Brooklyn</text>
+<text x="-7000" y="-10800">New Jersey</text><text x="9000" y="11700">Lower Bay</text>
+<path d="M-18500 17000h5000" stroke="white" stroke-width="90"/><text x="-16000" y="16500">5 km</text>
+<polyline id="route" fill="none" stroke="#8fa8b5" stroke-width="110" stroke-dasharray="180 180"/>
+<polyline id="past" fill="none" stroke="#52dfc8" stroke-width="150"/>
+<circle id="fix" r="310" fill="#52dfc8" stroke="white" stroke-width="90"/>
+</svg>
+<small id="key"><span class="teal">━ Observed</span> &nbsp; ┄ Remaining track</small>
+</section>
+<aside>
+<div class="row"><strong>Next report</strong><b id="time"></b></div>
+<svg id="detail" viewBox="-180 -90 360 180" aria-label="Report relative to predicted position, north up">
+<path d="M-180 0H180M0 -90V90" stroke="#213947"/>
+<circle id="band" fill="#ffc369" fill-opacity=".08" stroke="#ffc369" stroke-dasharray="4 3"/>
+<line id="miss" stroke="#eef7ff"/><circle r="5" fill="#ffc369"/>
+<circle id="dot" r="5" fill="#52dfc8" stroke="#fff"/>
+</svg>
+<div class="row"><small class="gold">● Forecast · 95% circle</small><small class="teal">● Observed</small></div>
+<div class="row" style="margin:14px 0 24px"><div><small>Error</small><br><b id="error"></b></div><div><small>Radius</small><br><b id="radius"></b></div><div><small>Interval</small><br><b id="interval"></b></div></div>
+<div class="row">Recent change probability <small>3 updates</small></div>
+<svg id="plot" viewBox="0 0 360 100" preserveAspectRatio="none" aria-label="Change probabilities from zero to one">
+<path d="M0 50H360" stroke="#395967" stroke-dasharray="3 4"/>
+<polyline id="east" fill="none" stroke="#52dfc8" stroke-width="1.6"/>
+<polyline id="north" fill="none" stroke="#ff91bc" stroke-width="1.6"/>
+<path id="marker" stroke="white"/>
+</svg>
+<div class="row"><small class="teal" id="pe"></small><small class="pink" id="pn"></small></div>
+</aside>
+</main>
+<nav><button id="play">Play</button><input id="step" type="range" aria-label="Forecast number" min="0"><span id="count"></span></nav>
+<footer><span>NOAA AIS · US Census 2023 · North up</span><span>Position detail auto-scales. A change can indicate motion or a bad fix.</span></footer>
+<script>
+const data=TRACK_DATA;
+const el=id=>document.getElementById(id);
+const track=el('track'),step=el('step'),play=el('play');
+let frames,points,timer;
+function draw(){
+ const i=+step.value,[t,x,y,u,v,r,e,n]=frames[i];
+ el('past').setAttribute('points',points.slice(0,i+3).join(' '));
+ el('fix').setAttribute('cx',x);el('fix').setAttribute('cy',-y);
+ const d=Math.hypot(x-u,y-v),scale=78/Math.max(d,r);
+ el('band').setAttribute('r',r*scale);
+ for(const [axis,value] of [['x',x-u],['y',v-y]]){
+   el('miss').setAttribute(axis+'2',value*scale);
+   el('dot').setAttribute('c'+axis,value*scale);
+ }
+ el('time').textContent=new Date(t*1000).toISOString().slice(11,19)+' UTC';
+ el('error').textContent=d.toFixed(1)+' m';
+ el('radius').textContent=r.toFixed(1)+' m';
+ el('interval').textContent=(t-(i?frames[i-1][0]:data[track.value].start[1][0]))+' s';
+ el('pe').textContent='East '+(100*e).toFixed(1)+'%';
+ el('pn').textContent='North '+(100*n).toFixed(1)+'%';
+ el('marker').setAttribute('d','M'+(360*i/step.max)+' 0v100');
+ el('count').textContent=(i+1)+' / '+frames.length;
+}
+function stop(){clearInterval(timer);timer=null;play.textContent='Play'}
+function select(){
+ stop();
+ const item=data[track.value];
+ frames=item.frames;
+ points=item.start.concat(frames).map(([,x,y])=>x+','+(-y));
+ el('route').setAttribute('points',points.join(' '));
+ step.max=frames.length-1;step.value=frames.reduce((best,f,i)=>Math.max(f[6],f[7])>Math.max(frames[best][6],frames[best][7])?i:best,0);
+ for(const [id,j] of [['east',6],['north',7]]){
+   el(id).setAttribute('points',frames.map((f,i)=>360*i/step.max+','+(99-98*f[j])).join(' '));
+ }
+ draw();
+}
+for(const name of Object.keys(data))track.add(new Option(name,name));
+track.onchange=select;step.oninput=draw;
+el('plot').onclick=event=>{
+ const box=el('plot').getBoundingClientRect();
+ step.value=Math.round(step.max*(event.clientX-box.left)/box.width);draw();
+};
+play.onclick=()=>{
+ if(timer)return stop();
+ if(step.value===step.max)step.value=0;
+ play.textContent='Pause';
+ timer=setInterval(()=>{step.stepUp();draw();if(step.value===step.max)stop()},160);
+};
+select();
+</script>
+</html>

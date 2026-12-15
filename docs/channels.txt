@@ -1,0 +1,41 @@
+Calibration n=8904, prior [0.1808 0.6156 0.2036], gain 0.9440
+January 9
+2674 matches, Brier prior 0.5187, raw 0.1370, adjusted 0.1356
+Raw top class: confidence 91.38%, accuracy 91.32%
+Adjusted top class: confidence 88.85%, accuracy 91.40%
+Multiple branches (1244): raw Brier 0.2221, adjusted 0.2218
+2625 channel starts, observed exits 2.29%
+All (2674): energy 78.66 -> 78.13 m, endpoint 134.78 -> 134.24 m, outside 0.150 -> 0.119 min
+Channel (2625): energy 75.41 -> 74.86 m, endpoint 129.56 -> 129.01 m, outside 0.083 -> 0.052 min
+Stayed (2565): energy 73.01 -> 72.36 m, endpoint 125.03 -> 124.31 m, outside 0.051 -> 0.027 min
+Exited (60): energy 177.75 -> 181.69 m, endpoint 323.26 -> 329.84 m, outside 1.473 -> 1.139 min
+January 10
+2979 matches, Brier prior 0.5451, raw 0.1292, adjusted 0.1281
+Raw top class: confidence 92.62%, accuracy 91.81%
+Adjusted top class: confidence 89.97%, accuracy 92.21%
+Multiple branches (1266): raw Brier 0.1998, adjusted 0.2010
+2915 channel starts, observed exits 2.74%
+All (2979): energy 84.35 -> 83.73 m, endpoint 144.20 -> 143.66 m, outside 0.185 -> 0.147 min
+Channel (2915): energy 82.45 -> 81.81 m, endpoint 141.24 -> 140.68 m, outside 0.101 -> 0.062 min
+Stayed (2835): energy 78.60 -> 77.90 m, endpoint 134.12 -> 133.54 m, outside 0.065 -> 0.037 min
+Exited (80): energy 218.84 -> 220.46 m, endpoint 393.48 -> 393.61 m, outside 1.365 -> 0.955 min
+January 11
+3555 matches, Brier prior 0.5282, raw 0.1273, adjusted 0.1266
+Raw top class: confidence 92.14%, accuracy 92.01%
+Adjusted top class: confidence 89.56%, accuracy 91.93%
+Multiple branches (1624): raw Brier 0.2059, adjusted 0.2065
+3500 channel starts, observed exits 1.69%
+All (3555): energy 77.65 -> 77.05 m, endpoint 132.23 -> 131.67 m, outside 0.126 -> 0.099 min
+Channel (3500): energy 76.84 -> 76.23 m, endpoint 130.82 -> 130.25 m, outside 0.069 -> 0.041 min
+Stayed (3441): energy 74.84 -> 74.14 m, endpoint 127.14 -> 126.41 m, outside 0.058 -> 0.035 min
+Exited (59): energy 193.36 -> 197.94 m, endpoint 345.62 -> 354.12 m, outside 0.705 -> 0.425 min
+January 9–11
+9208 matches, Brier prior 0.5309, raw 0.1307, adjusted 0.1297
+Raw top class: confidence 92.07%, accuracy 91.75%
+Adjusted top class: confidence 89.49%, accuracy 91.87%
+Multiple branches (4134): raw Brier 0.2089, adjusted 0.2094
+9040 channel starts, observed exits 2.20%
+All (9208): energy 80.11 -> 79.52 m, endpoint 136.85 -> 136.30 m, outside 0.152 -> 0.120 min
+Channel (9040): energy 78.23 -> 77.63 m, endpoint 133.81 -> 133.25 m, outside 0.083 -> 0.051 min
+Stayed (8841): energy 75.52 -> 74.83 m, endpoint 128.76 -> 128.09 m, outside 0.058 -> 0.033 min
+Exited (199): energy 198.90 -> 202.09 m, endpoint 358.12 -> 362.68 m, outside 1.202 -> 0.853 min

@@ -1,0 +1,7 @@
+New York | February 2023 | calibration 8411 | test 8278 | terminal forecasts 11
+lead_s straight_mean_m model_mean_m radius95_m coverage_pct
+60 27.41 22.94 51.79 94.83
+120 66.38 50.78 121.11 94.79
+180 118.44 83.67 212.01 94.76
+240 181.89 121.38 320.44 94.71
+300 255.31 166.88 442.06 94.55

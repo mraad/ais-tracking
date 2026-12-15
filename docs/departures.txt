@@ -1,0 +1,31 @@
+New York | Calibration Feb 10 | Test Feb 11-13, 2023
+Mean Brier score | windows exits constant alert straight repeat route geography combined
+11 2700 44 0.016031 0.016025 0.016004 0.015519 0.014666 0.014369 0.014485
+12 1629 31 0.018680 0.018714 0.019061 0.015571 0.016485 0.014131 0.013975
+13 3163 71 0.021991 0.021955 0.021705 0.021105 0.019158 0.019277 0.019189
+All 7492 146 0.019123 0.019113 0.019076 0.017888 0.016958 0.016389 0.016360
+Nonoverlap 1575 34 0.021158 0.021142 0.020964 0.020068 0.018817 0.018664 0.018641
+All | windows exits in-channel-turns
+total 7492 146 1218
+alert 535 16 158
+straight 2179 73 841
+repeat 184 47 70
+route 368 90 144
+route+repeat 74 31 25
+alert+route 48 12 24
+alert-no-route 487 4 134
+alert+route+repeat 4 2 0
+Nonoverlap | windows exits in-channel-turns
+total 1575 34 259
+alert 118 4 37
+straight 458 20 176
+repeat 36 9 15
+route 89 21 31
+route+repeat 15 5 7
+alert+route 8 3 3
+alert-no-route 110 1 34
+alert+route+repeat 1 1 0
+Paired 95% segment bootstrap intervals | Brier differences
+route minus alert: -0.003868 to -0.000877
+geography minus alert: -0.004563 to -0.001115
+combined minus geography: -0.000168 to +0.000084

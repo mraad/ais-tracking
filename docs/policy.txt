@@ -1,0 +1,42 @@
+New York
+Use MPPI for 1, 2–4, 5+ segments: [True, True, True]
+Day 12: slow/moving multipliers 1.301/2.306, MPPI selected 2655/2828
+Day 13: slow/moving multipliers 1.324/2.355, MPPI selected 3565/3931
+Day 14: slow/moving multipliers 1.419/2.513, MPPI selected 3146/3574
+Overall (21043): coverage 86.87% -> 93.82%, radius 46.47 -> 64.69 m, loss 4.404 -> 4.367 m
+Slow (10232): coverage 79.24% -> 94.59%, radius 29.60 -> 72.58 m, loss 4.291 -> 4.168 m
+Moving (10811): coverage 94.09% -> 93.10%, radius 62.44 -> 57.23 m, loss 4.510 -> 4.555 m
+All (10333): straight 156.79, MPPI policy 102.53, selected 102.53 m
+Matched (9366): straight 147.05, MPPI policy 87.19, selected 87.19 m
+Los Angeles
+Use MPPI for 1, 2–4, 5+ segments: [False, True, True]
+Day 12: slow/moving multipliers 0.868/3.175, MPPI selected 807/1142
+Day 13: slow/moving multipliers 0.927/3.557, MPPI selected 831/1122
+Day 14: slow/moving multipliers 0.852/3.533, MPPI selected 594/770
+Overall (9179): coverage 93.37% -> 94.24%, radius 55.80 -> 63.14 m, loss 7.197 -> 7.247 m
+Slow (5801): coverage 94.12% -> 95.02%, radius 44.30 -> 51.87 m, loss 5.238 -> 5.413 m
+Moving (3378): coverage 92.07% -> 92.90%, radius 75.55 -> 82.50 m, loss 10.561 -> 10.399 m
+All (3034): straight 160.20, MPPI policy 129.66, selected 125.09 m
+Matched (2541): straight 146.12, MPPI policy 109.65, selected 104.20 m
+Fallback on matches (309): straight 127.89, MPPI policy 172.71, selected 127.89 m
+Houston
+Use MPPI for 1, 2–4, 5+ segments: [True, True, True]
+Day 12: slow/moving multipliers 0.852/1.956, MPPI selected 11098/11182
+Day 13: slow/moving multipliers 0.918/1.887, MPPI selected 8679/8787
+Day 14: slow/moving multipliers 0.873/1.894, MPPI selected 11479/11822
+Overall (43178): coverage 94.47% -> 95.03%, radius 44.72 -> 46.16 m, loss 2.756 -> 2.740 m
+Slow (10501): coverage 95.73% -> 95.46%, radius 47.58 -> 45.92 m, loss 2.755 -> 2.714 m
+Moving (32677): coverage 94.06% -> 94.89%, radius 43.80 -> 46.24 m, loss 2.756 -> 2.748 m
+All (31791): straight 139.52, MPPI policy 74.01, selected 74.01 m
+Matched (31256): straight 136.30, MPPI policy 69.67, selected 69.67 m
+Miami
+Use MPPI for 1, 2–4, 5+ segments: [False, True, True]
+Day 12: slow/moving multipliers 1.430/16.705, MPPI selected 1251/5556
+Day 13: slow/moving multipliers 1.937/16.547, MPPI selected 1121/5247
+Day 14: slow/moving multipliers 1.595/18.687, MPPI selected 1442/4064
+Overall (29472): coverage 85.79% -> 95.05%, radius 80.79 -> 241.18 m, loss 29.050 -> 19.319 m
+Slow (13658): coverage 92.28% -> 95.80%, radius 36.95 -> 64.14 m, loss 8.835 -> 9.133 m
+Moving (15814): coverage 80.18% -> 94.40%, radius 118.66 -> 394.08 m, loss 46.509 -> 28.115 m
+All (14867): straight 244.33, MPPI policy 244.22, selected 234.77 m
+Matched (6468): straight 192.28, MPPI policy 192.03, selected 170.32 m
+Fallback on matches (2654): straight 171.65, MPPI policy 224.57, selected 171.65 m

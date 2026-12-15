@@ -1,0 +1,11 @@
+case,reference,alternative,n,both,removed,added,neither,change_pp,low_pp,high_pp
+quiet,fixed,local,2000,173,53,0,1774,-2.65,-3.351,-1.95
+quiet,fixed,confirmed,2000,205,21,0,1774,-1.05,-1.5,-0.6
+isolated,fixed,local,2000,1031,128,0,841,-6.4,-7.5,-5.35
+isolated,fixed,confirmed,2000,1121,38,1,840,-1.85,-2.5,-1.3
+simultaneous,fixed,local,2000,1080,79,18,823,-3.05,-4.05,-2.15
+simultaneous,fixed,confirmed,2000,1141,18,17,824,-0.05,-0.65,0.55
+wave,fixed,local,2000,1112,47,35,806,-0.6,-1.5,0.25
+wave,fixed,confirmed,2000,1142,17,27,814,0.5,-0.15,1.15
+stopped,fixed,local,2000,201,25,14,1760,-0.55,-1.15,0.051
+stopped,fixed,confirmed,2000,218,8,13,1761,0.25,-0.2,0.7

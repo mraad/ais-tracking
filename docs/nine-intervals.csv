@@ -1,0 +1,46 @@
+port,comparison,mean_m,lower_m,upper_m
+New York,C-A_error,-98.4821,-117.8674,-80.1329
+New York,D-C_loss,-1.4645,-2.819,-0.208
+New York,E-C_loss,-2.8669,-4.7922,-1.2342
+New York,F-C_loss,-1.5314,-2.7624,-0.397
+New York,G-C_loss,-2.1107,-3.28,-0.9966
+Los Angeles,C-A_error,-34.861,-57.244,-11.9993
+Los Angeles,D-C_loss,-1.8429,-2.9852,-0.5752
+Los Angeles,E-C_loss,-1.2573,-2.3104,-0.195
+Los Angeles,F-C_loss,-1.5515,-2.7132,-0.2513
+Los Angeles,G-C_loss,-1.5515,-2.7132,-0.2513
+Houston,C-A_error,-118.085,-132.4395,-101.8838
+Houston,D-C_loss,-0.3088,-0.63,0.0011
+Houston,E-C_loss,-0.2242,-0.4313,-0.0373
+Houston,F-C_loss,-0.3165,-0.6482,0.0017
+Houston,G-C_loss,-0.1356,-0.6246,0.3849
+Miami,C-A_error,-5.7768,-17.633,5.8093
+Miami,D-C_loss,0.3418,-2.7209,3.3957
+Miami,E-C_loss,-2.5703,-4.0475,-0.906
+Miami,F-C_loss,0.8474,-2.5089,4.2201
+Miami,G-C_loss,0.8474,-2.5089,4.2201
+New Orleans,C-A_error,-367.9837,-426.025,-307.0104
+New Orleans,D-C_loss,-0.4684,-0.7281,-0.2219
+New Orleans,E-C_loss,-0.2994,-0.5766,-0.0372
+New Orleans,F-C_loss,-0.6314,-0.9226,-0.3451
+New Orleans,G-C_loss,-0.591,-0.9682,-0.2166
+Savannah,C-A_error,-205.4527,-241.2616,-169.9004
+Savannah,D-C_loss,-0.1786,-0.4557,0.0902
+Savannah,E-C_loss,-0.0873,-0.3193,0.1611
+Savannah,F-C_loss,-0.1644,-0.3874,0.072
+Savannah,G-C_loss,-0.0229,-0.45,0.5274
+San Francisco,C-A_error,-74.6041,-118.3529,-36.6515
+San Francisco,D-C_loss,-4.0231,-6.5864,-1.7237
+San Francisco,E-C_loss,-2.9962,-5.1621,-1.1836
+San Francisco,F-C_loss,-4.1305,-6.8095,-1.7868
+San Francisco,G-C_loss,-4.1305,-6.8095,-1.7868
+Norfolk,C-A_error,-52.6014,-74.5128,-31.6127
+Norfolk,D-C_loss,-0.5741,-1.4671,0.3718
+Norfolk,E-C_loss,-0.6496,-1.1692,-0.1155
+Norfolk,F-C_loss,-0.5139,-1.4068,0.4709
+Norfolk,G-C_loss,-0.5139,-1.4068,0.4709
+Seattle,C-A_error,25.8485,8.6409,41.4179
+Seattle,D-C_loss,-8.1005,-12.7119,-3.6988
+Seattle,E-C_loss,1.7677,-1.8322,5.9338
+Seattle,F-C_loss,-7.7296,-12.218,-3.5541
+Seattle,G-C_loss,-7.7296,-12.218,-3.5541

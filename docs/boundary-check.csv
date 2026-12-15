@@ -1,0 +1,4 @@
+event,boundary,trials,draws,rejected,covered
+isolated,0.0,3000,2000,47,2883
+coordinated,-0.02,3000,2000,49,2881
+fault,0.02,3000,2000,38,2862

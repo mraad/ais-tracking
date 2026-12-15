@@ -1,0 +1,27 @@
+January 1–14
+Group | below | along onset | cross onset | peer large / available onsets
+Unknown | 7913 | 298 | 145 | 2/73
+Neither | 35287 | 875 | 158 | 0/153
+Receiver only | 3814 | 422 | 21 | 0/42
+Heading only | 3436 | 196 | 288 | 4/114
+Both | 511 | 44 | 54 | 0/27
+Detector: receiver 422/443, heading 288/484, balanced agreement 77.38%
+Current error: receiver 421/443, heading 339/484, balanced agreement 82.54%
+January 15–31
+Group | below | along onset | cross onset | peer large / available onsets
+Unknown | 9806 | 615 | 214 | 8/135
+Neither | 27755 | 1494 | 131 | 7/132
+Receiver only | 1651 | 425 | 4 | 2/32
+Heading only | 3304 | 245 | 276 | 2/74
+Both | 216 | 64 | 24 | 0/8
+Detector: receiver 425/429, heading 276/521, balanced agreement 76.02%
+Current error: receiver 426/429, heading 305/521, balanced agreement 78.92%
+All
+Group | below | along onset | cross onset | peer large / available onsets
+Unknown | 17719 | 913 | 359 | 10/208
+Neither | 63042 | 2369 | 289 | 7/285
+Receiver only | 5465 | 847 | 25 | 2/74
+Heading only | 6740 | 441 | 564 | 6/188
+Both | 727 | 108 | 78 | 0/35
+Detector: receiver 847/872, heading 564/1005, balanced agreement 76.63%
+Current error: receiver 847/872, heading 644/1005, balanced agreement 80.61%

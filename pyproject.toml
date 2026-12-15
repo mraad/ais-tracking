@@ -1,0 +1,6 @@
+[project]
+name = "ais-tracking"
+version = "0.1.0"
+description = "Study changes in simulated and historical vessel motion"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2", "matplotlib>=3.9"]

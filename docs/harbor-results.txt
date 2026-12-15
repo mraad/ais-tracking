@@ -1,0 +1,5 @@
+9 segments, 2378 forecasts, median interval 70 s
+Two fixes: median 9.23 m, RMSE 27.94 m
+Kalman: median 9.59 m, RMSE 28.42 m
+95% coverage: 94.91%
+Mean log density per axis: independent -1.2083, path -1.1042

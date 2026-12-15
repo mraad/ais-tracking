@@ -1,0 +1,44 @@
+January 1
+9 segments, 2378 forecasts, median interval 70 s
+Two fixes: median 9.23 m, RMSE 27.94 m
+Kalman: median 9.59 m, RMSE 28.42 m
+95% coverage: 94.91%
+Mean log density per axis: independent -1.2083, path -1.1042
+Largest Kalman error 331.9 m after 181 s, 5.7% of squared error
+Kalman 99th percentile 101.8 m, 0 errors above 500 m
+Moving: 981 forecasts, coverage 88.79%
+Slow: 1397 forecasts, coverage 99.21%
+Above 90 s: 603 forecasts, coverage 99.67%
+Up to 90 s: 1775 forecasts, coverage 93.30%
+New / old / mixed / incomplete: 25 / 0 / 2 / 0
+Below threshold, new / old / mixed / incomplete: 1567 / 342 / 374 / 16
+Recent peer matches: 0
+Screened transitions above 20 m/s: 2, gap only: 131
+20 supported cells, 20 tested, 7 at or above 10%, peak 62.5%, rotation p=0.001
+
+January 2
+23 segments, 4321 forecasts, median interval 70 s
+Two fixes: median 7.84 m, RMSE 83.56 m
+Kalman: median 8.11 m, RMSE 97.90 m
+95% coverage: 94.38%
+Mean log density per axis: independent -1.3735, path -1.2417
+Largest Kalman error 5049.4 m after 210 s, 61.6% of squared error
+Kalman 99th percentile 129.3 m, 4 errors above 500 m
+Moving: 2251 forecasts, coverage 89.43%
+Slow: 2070 forecasts, coverage 99.76%
+Above 90 s: 1293 forecasts, coverage 99.61%
+Up to 90 s: 3028 forecasts, coverage 92.14%
+New / old / mixed / incomplete: 53 / 2 / 1 / 0
+Below threshold, new / old / mixed / incomplete: 2839 / 591 / 663 / 46
+Recent peer matches: 408
+Aligned error vectors: 239
+Mean squared standardized distance, solo 1.256, peer-subtracted 2.035
+Screened transitions above 20 m/s: 6, gap only: 321
+Prior day route matches: 1645
+Aligned error vectors: 1091
+Mean squared standardized distance, solo 1.927, peer-subtracted 1.732
+30 supported cells, 7 tested, 5 at or above 10%, peak 47.9%, rotation p=0.001
+
+Recurring high cells with a shared edge: 2 pairs
+(1, 1) km and (3, 1) km
+(7, -13) km and (7, -11) km

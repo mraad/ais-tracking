@@ -1,0 +1,25 @@
+New York 2020 days 6–7
+8677 reports, Kalman 25.01 m, corrected 20.74 m, coverage 93.14%
+Moving 4523: 94.41%, slow 4154: 91.77%, radius factors 2.6131 moving, 0.5467 slow
+2982 of 3184 windows matched
+Energy in m: straight 153.03, historical 86.91, MPPI 83.26
+Los Angeles 2020 days 6–7
+4155 reports, Kalman 21.51 m, corrected 20.55 m, coverage 93.43%
+Moving 1820: 96.48%, slow 2335: 91.05%, radius factors 3.1145 moving, 0.7510 slow
+951 of 1155 windows matched
+Energy in m: straight 140.90, historical 110.02, MPPI 103.37
+Houston 2020 days 6–7
+17722 reports, Kalman 30.95 m, corrected 20.85 m, coverage 94.63%
+Moving 13496: 94.64%, slow 4226: 94.60%, radius factors 1.8131 moving, 0.9106 slow
+8851 of 8906 windows matched
+Energy in m: straight 141.84, historical 71.34, MPPI 68.80
+New York 2020 to 2023 days 9–11
+19232 reports, Kalman 18.71 m, corrected 16.05 m, coverage 89.07%
+Moving 9868: 96.03%, slow 9364: 81.73%, radius factors 2.6131 moving, 0.5467 slow
+8942 of 9503 windows matched
+Energy in m: straight 138.57, historical 84.05, MPPI 79.60
+New York 2023 to 2020 days 1–7
+28598 reports, Kalman 22.13 m, corrected 18.32 m, coverage 96.69%
+Moving 12995: 96.23%, slow 15603: 97.06%, radius factors 3.0644 moving, 0.9258 slow
+8484 of 8757 windows matched
+Energy in m: straight 156.72, historical 90.22, MPPI 86.97

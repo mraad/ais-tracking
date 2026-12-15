@@ -1,0 +1,69 @@
+New York
+Use MPPI for 1, 2–4, 5+ segments: [True, True, True]
+Day 4: slow/moving multipliers 1.099/3.033, MPPI selected 2929/3305
+Day 5: slow/moving multipliers 1.420/3.430, MPPI selected 2762/2918
+Day 6: slow/moving multipliers 1.245/3.166, MPPI selected 2732/3012
+Overall (20035): coverage 89.86% -> 94.93%, radius 46.13 -> 73.39 m, loss 7.866 -> 8.101 m
+Slow (10422): coverage 86.78% -> 95.04%, radius 30.90 -> 70.25 m, loss 3.938 -> 4.444 m
+Moving (9613): coverage 93.20% -> 94.82%, radius 62.64 -> 76.80 m, loss 12.124 -> 12.066 m
+All (9235): straight 164.57, MPPI policy 116.05, selected 116.05 m
+Matched (8423): straight 146.15, MPPI policy 92.96, selected 92.96 m
+Motion: coverage 94.93%, radius 73.39 m, loss 8.101 m
+Speed: coverage 94.96%, radius 73.85 m, loss 8.056 m
+Interval: coverage 94.34%, radius 56.74 m, loss 7.355 m
+Type: coverage 94.92%, radius 71.98 m, loss 8.000 m
+Location: coverage 93.24%, radius 66.25 m, loss 8.013 m
+Previous error: coverage 94.92%, radius 67.89 m, loss 7.035 m
+
+Los Angeles
+Use MPPI for 1, 2–4, 5+ segments: [False, True, True]
+Day 4: slow/moving multipliers 0.887/4.265, MPPI selected 323/527
+Day 5: slow/moving multipliers 1.021/3.982, MPPI selected 534/639
+Day 6: slow/moving multipliers 1.002/3.633, MPPI selected 647/942
+Overall (6289): coverage 94.16% -> 96.47%, radius 61.49 -> 78.32 m, loss 5.280 -> 5.544 m
+Slow (4011): coverage 93.72% -> 96.31%, radius 53.69 -> 69.26 m, loss 4.010 -> 4.390 m
+Moving (2278): coverage 94.95% -> 96.75%, radius 75.22 -> 94.27 m, loss 7.516 -> 7.576 m
+All (2108): straight 143.99, MPPI policy 111.63, selected 108.73 m
+Matched (1709): straight 142.74, MPPI policy 102.82, selected 99.25 m
+Fallback on matches (205): straight 131.50, MPPI policy 161.27, selected 131.50 m
+Motion: coverage 96.47%, radius 78.32 m, loss 5.544 m
+Speed: coverage 96.26%, radius 76.59 m, loss 5.570 m
+Interval: coverage 93.69%, radius 54.12 m, loss 4.974 m
+Type: coverage 95.83%, radius 76.39 m, loss 5.652 m
+Location: coverage 93.99%, radius 65.01 m, loss 5.329 m
+Previous error: coverage 94.88%, radius 68.18 m, loss 4.565 m
+
+Houston
+Use MPPI for 1, 2–4, 5+ segments: [True, True, True]
+Day 4: slow/moving multipliers 0.944/1.998, MPPI selected 9056/9167
+Day 5: slow/moving multipliers 1.140/2.003, MPPI selected 6280/6330
+Day 6: slow/moving multipliers 1.111/2.028, MPPI selected 6798/6925
+Overall (29115): coverage 93.66% -> 95.13%, radius 44.43 -> 49.69 m, loss 2.682 -> 2.699 m
+Slow (5915): coverage 92.95% -> 94.62%, radius 46.51 -> 53.80 m, loss 3.049 -> 3.179 m
+Moving (23200): coverage 93.84% -> 95.26%, radius 43.90 -> 48.64 m, loss 2.589 -> 2.577 m
+All (22422): straight 142.25, MPPI policy 73.62, selected 73.62 m
+Matched (22134): straight 141.40, MPPI policy 71.88, selected 71.88 m
+Motion: coverage 95.13%, radius 49.69 m, loss 2.699 m
+Speed: coverage 95.20%, radius 49.97 m, loss 2.688 m
+Interval: coverage 95.12%, radius 44.81 m, loss 2.493 m
+Type: coverage 95.22%, radius 50.01 m, loss 2.700 m
+Location: coverage 94.66%, radius 46.39 m, loss 2.572 m
+Previous error: coverage 95.15%, radius 48.16 m, loss 2.560 m
+
+Miami
+Use MPPI for 1, 2–4, 5+ segments: [False, True, True]
+Day 4: slow/moving multipliers 2.942/9.569, MPPI selected 2794/7554
+Day 5: slow/moving multipliers 2.528/9.328, MPPI selected 4303/10584
+Day 6: slow/moving multipliers 2.146/8.848, MPPI selected 5512/14778
+Overall (72846): coverage 89.26% -> 96.02%, radius 86.56 -> 165.61 m, loss 11.337 -> 10.005 m
+Slow (35643): coverage 89.85% -> 95.69%, radius 30.39 -> 78.79 m, loss 6.886 -> 6.515 m
+Moving (37203): coverage 88.68% -> 96.33%, radius 140.37 -> 248.79 m, loss 15.602 -> 13.349 m
+All (32916): straight 198.32, MPPI policy 186.39, selected 178.39 m
+Matched (17035): straight 238.05, MPPI policy 215.01, selected 199.55 m
+Fallback on matches (4426): straight 143.00, MPPI policy 202.54, selected 143.00 m
+Motion: coverage 96.02%, radius 165.61 m, loss 10.005 m
+Speed: coverage 95.98%, radius 168.69 m, loss 10.095 m
+Interval: coverage 95.99%, radius 163.51 m, loss 9.960 m
+Type: coverage 95.49%, radius 146.73 m, loss 9.139 m
+Location: coverage 95.84%, radius 167.42 m, loss 9.434 m
+Previous error: coverage 95.86%, radius 132.70 m, loss 8.345 m

@@ -1,0 +1,16 @@
+New York, 2023-02-10 | 52 segments
+Scales [slow, moving] x [small, large]: [[0.8681, 0.9135], [1.8298, 6.101]]
+MPPI [1, 2-4, 5+]: [True, True, True]
+Matched 3570, detector updates 4053, onsets 129, along 39
+Group N raw_m corrected_m coverage_pct mean_radius_m loss_m
+all 7634 23.711 21.375 93.20 57.312 6.612
+slow 3576 12.866 12.866 92.48 54.377 3.701
+moving 4058 33.269 28.873 93.84 59.899 9.178
+previous-large 707 79.966 65.596 89.25 135.552 28.441
+Released exits 6, released with lower free energy 88
+Group N | mean energy / endpoint (m): straight, free, channel, release rule
+all 3880 160.938/264.254 110.289/180.405 109.441/179.431 109.548/179.567
+mppi 3543 148.151/245.080 92.684/153.255 91.756/152.188 91.873/152.337
+mapped 3479 148.344/245.376 91.462/150.949 90.517/149.863 90.636/150.014
+exit 53 202.542/337.644 194.765/326.383 199.927/336.107 200.210/336.632
+released 252 282.457/455.722 153.090/246.820 151.446/244.726 153.090/246.820

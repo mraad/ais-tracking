@@ -1,0 +1,17 @@
+Miami all types, January 2009 days 6–7
+17169 reports, Kalman 20.69 m, corrected 21.60 m, coverage 95.79%
+Moving 8473: 94.83%, slow 8696: 96.72%, radius factors 5.1685 moving, 0.9703 slow
+3168 of 8052 windows matched
+Energy in m: straight 147.50, historical 176.03, MPPI 158.95
+January 6–31
+Same direction for 711/797 large paired changes
+Alert onset: 9510 moving updates
+Turn proxy: 381/6231 (6.11%)
+Heading change: 1427/7232 (19.73%)
+Below threshold: 82243 moving updates
+Turn proxy: 2473/55686 (4.44%)
+Heading change: 7048/63891 (11.03%)
+Up to 60 s, Onset: heading 1234/5326 (23.17%)
+Up to 60 s, Below: heading 6695/62170 (10.77%)
+61–120 s, Onset: heading 193/1906 (10.13%)
+61–120 s, Below: heading 353/1721 (20.51%)

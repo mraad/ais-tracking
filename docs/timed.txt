@@ -1,0 +1,28 @@
+New York: 10272 eligible starts
+All, Reports: onset 104/248 (41.94%), below 2434/9479 (25.68%)
+All, Seconds: onset 108/260 (41.54%), below 2425/9449 (25.66%)
+Up to 60 s, Reports: onset 0/1 (0.00%), below 36/146 (24.66%)
+Up to 60 s, Seconds: onset n/a, below 36/145 (24.83%)
+61–120 s, Reports: onset 104/247 (42.11%), below 2398/9333 (25.69%)
+61–120 s, Seconds: onset 108/260 (41.54%), below 2389/9304 (25.68%)
+Los Angeles: 3175 eligible starts
+All, Reports: onset 46/104 (44.23%), below 786/2712 (28.98%)
+All, Seconds: onset 50/110 (45.45%), below 784/2701 (29.03%)
+Up to 60 s, Reports: onset 0/1 (0.00%), below 9/41 (21.95%)
+Up to 60 s, Seconds: onset 0/1 (0.00%), below 9/39 (23.08%)
+61–120 s, Reports: onset 46/103 (44.66%), below 777/2671 (29.09%)
+61–120 s, Seconds: onset 50/109 (45.87%), below 775/2662 (29.11%)
+Houston: 31954 eligible starts
+All, Reports: onset 306/838 (36.52%), below 6696/29867 (22.42%)
+All, Seconds: onset 318/885 (35.93%), below 6641/29711 (22.35%)
+Up to 60 s, Reports: onset 1/11 (9.09%), below 108/442 (24.43%)
+Up to 60 s, Seconds: onset 1/11 (9.09%), below 105/437 (24.03%)
+61–120 s, Reports: onset 305/827 (36.88%), below 6588/29425 (22.39%)
+61–120 s, Seconds: onset 317/874 (36.27%), below 6536/29274 (22.33%)
+Miami: 67605 eligible starts
+All, Reports: onset 784/4808 (16.31%), below 4592/38079 (12.06%)
+All, Seconds: onset 835/5229 (15.97%), below 4680/38627 (12.12%)
+Up to 60 s, Reports: onset 640/3541 (18.07%), below 4338/36865 (11.77%)
+Up to 60 s, Seconds: onset 685/3902 (17.56%), below 4358/37022 (11.77%)
+61–120 s, Reports: onset 144/1267 (11.37%), below 254/1214 (20.92%)
+61–120 s, Seconds: onset 150/1327 (11.30%), below 322/1605 (20.06%)

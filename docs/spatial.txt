@@ -1,0 +1,47 @@
+New York
+Day N | coverage_pct/radius_m/loss_m Baseline Cell Kriging
+14 2461 94.56/72.544/10.899 95.29/71.719/10.691 94.96/70.002/10.732
+15 3096 96.48/65.734/6.267 96.64/61.116/6.009 96.38/60.237/6.038
+16 3062 95.07/67.934/6.742 95.69/67.451/6.579 95.49/66.043/6.603
+All 8619 95.43/68.460/7.758 95.92/66.394/7.548 95.66/65.088/7.579
+Cell minus baseline loss, 95% interval: -0.297 to -0.125 m
+Kriging minus baseline loss, 95% interval: -0.255 to -0.095 m
+Kriging minus cell loss, 95% interval: +0.001 to +0.065 m
+Trend tests 24, recurrent 3, FDR passes 0
+Upper scale: 235/2746 misses
+Lower scale: 159/5873 misses
+Recurrent: 83/1000 misses
+Other tested: 212/6202 misses
+Untested: 99/1417 misses
+
+Los Angeles
+Day N | coverage_pct/radius_m/loss_m Baseline Cell Kriging
+14 1372 95.92/87.251/4.673 95.77/86.106/4.857 95.77/85.529/4.691
+15 1646 96.48/81.388/3.867 96.23/80.153/3.830 96.54/79.791/3.798
+16 1314 95.05/93.616/5.055 95.28/94.340/4.892 94.82/92.373/4.981
+All 4332 95.87/86.954/4.483 95.80/86.342/4.477 95.78/85.425/4.440
+Cell minus baseline loss, 95% interval: -0.131 to +0.150 m
+Kriging minus baseline loss, 95% interval: -0.076 to +0.007 m
+Kriging minus cell loss, 95% interval: -0.148 to +0.066 m
+Trend tests 14, recurrent 0, FDR passes 0
+Upper scale: 75/940 misses
+Lower scale: 104/3392 misses
+Recurrent: 0/0 misses
+Other tested: 120/2971 misses
+Untested: 59/1361 misses
+
+Houston
+Day N | coverage_pct/radius_m/loss_m Baseline Cell Kriging
+14 8090 94.94/44.136/2.249 94.85/43.133/2.189 94.99/43.254/2.177
+15 6733 95.56/43.797/2.756 95.98/43.241/2.556 95.96/43.149/2.620
+16 8198 94.47/44.181/2.516 94.63/43.362/2.357 94.72/43.378/2.409
+All 23021 94.96/44.053/2.493 95.10/43.246/2.356 95.18/43.268/2.389
+Cell minus baseline loss, 95% interval: -0.176 to -0.099 m
+Kriging minus baseline loss, 95% interval: -0.127 to -0.082 m
+Kriging minus cell loss, 95% interval: +0.013 to +0.055 m
+Trend tests 59, recurrent 5, FDR passes 0
+Upper scale: 549/5834 misses
+Lower scale: 612/17187 misses
+Recurrent: 258/1766 misses
+Other tested: 821/20239 misses
+Untested: 82/1016 misses

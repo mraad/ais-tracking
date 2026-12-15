@@ -1,0 +1,20 @@
+New York
+7 (7277): coverage 97.38% -> 97.07%, radius 72.26 -> 65.72 m, loss 6.979 -> 6.183 m
+8 (6266): coverage 94.73% -> 94.48%, radius 58.00 -> 60.80 m, loss 5.593 -> 5.180 m
+9 (6165): coverage 94.68% -> 94.06%, radius 53.57 -> 53.95 m, loss 5.322 -> 4.999 m
+Pooled (19708): coverage 95.69% -> 95.31%, radius 61.88 -> 60.47 m, loss 6.020 -> 5.494 m
+Los Angeles
+7 (3869): coverage 94.88% -> 94.62%, radius 55.58 -> 58.54 m, loss 5.250 -> 4.528 m
+8 (3084): coverage 94.20% -> 94.52%, radius 67.39 -> 70.55 m, loss 7.476 -> 5.731 m
+9 (3683): coverage 96.12% -> 95.68%, radius 62.53 -> 59.39 m, loss 4.440 -> 3.747 m
+Pooled (10636): coverage 95.11% -> 94.96%, radius 61.41 -> 62.32 m, loss 5.615 -> 4.606 m
+Houston
+7 (13501): coverage 95.75% -> 95.27%, radius 50.39 -> 48.50 m, loss 2.823 -> 2.703 m
+8 (10733): coverage 94.29% -> 94.10%, radius 48.82 -> 48.10 m, loss 3.250 -> 3.104 m
+9 (12795): coverage 96.43% -> 96.46%, radius 45.74 -> 44.94 m, loss 2.281 -> 2.203 m
+Pooled (37029): coverage 95.56% -> 95.34%, radius 48.33 -> 47.15 m, loss 2.759 -> 2.646 m
+Miami
+7 (24379): coverage 94.41% -> 94.78%, radius 140.66 -> 118.09 m, loss 10.601 -> 8.936 m
+8 (22833): coverage 94.31% -> 94.88%, radius 151.10 -> 124.73 m, loss 11.243 -> 9.226 m
+9 (21341): coverage 93.39% -> 93.65%, radius 172.53 -> 142.74 m, loss 12.598 -> 10.622 m
+Pooled (68553): coverage 94.06% -> 94.46%, radius 154.06 -> 127.98 m, loss 11.437 -> 9.558 m

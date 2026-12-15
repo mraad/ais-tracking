@@ -1,0 +1,58 @@
+95% scale slow 0.9258, moving 3.0644
+January 6: 5923 forecasts, coverage 95.85%, 2774 five-minute windows
+Matched: 2617, median minimum ESS 29.1
+Straight: energy 162.06 m, center endpoint error 270.99 m
+Pooled: energy 98.20 m, center endpoint error 152.26 m
+Branches: energy 92.52 m, center endpoint error 152.26 m
+Halfway: energy 108.07 m, center endpoint error 184.30 m
+MPPI: energy 88.32 m, center endpoint error 151.04 m
+Multiple branches: 1136, median minimum ESS 26.2
+Straight: energy 141.13 m, center endpoint error 238.92 m
+Pooled: energy 101.53 m, center endpoint error 161.40 m
+Branches: energy 88.47 m, center endpoint error 161.40 m
+Halfway: energy 96.77 m, center endpoint error 176.80 m
+MPPI: energy 86.43 m, center endpoint error 161.38 m
+January 7: 5582 forecasts, coverage 96.43%, 3036 five-minute windows
+Matched: 2972, median minimum ESS 29.4
+Straight: energy 160.00 m, center endpoint error 266.43 m
+Pooled: energy 98.35 m, center endpoint error 152.46 m
+Branches: energy 92.69 m, center endpoint error 152.46 m
+Halfway: energy 108.17 m, center endpoint error 183.52 m
+MPPI: energy 89.61 m, center endpoint error 152.53 m
+Multiple branches: 1383, median minimum ESS 25.6
+Straight: energy 140.83 m, center endpoint error 236.77 m
+Pooled: energy 106.80 m, center endpoint error 167.23 m
+Branches: energy 94.62 m, center endpoint error 167.23 m
+Halfway: energy 99.65 m, center endpoint error 178.47 m
+MPPI: energy 91.80 m, center endpoint error 167.48 m
+January 8: 6696 forecasts, coverage 96.62%, 3402 five-minute windows
+Matched: 3315, median minimum ESS 31.8
+Straight: energy 147.49 m, center endpoint error 246.55 m
+Pooled: energy 88.85 m, center endpoint error 136.35 m
+Branches: energy 84.63 m, center endpoint error 136.35 m
+Halfway: energy 98.38 m, center endpoint error 166.77 m
+MPPI: energy 80.62 m, center endpoint error 135.99 m
+Multiple branches: 1426, median minimum ESS 27.8
+Straight: energy 124.39 m, center endpoint error 210.28 m
+Pooled: energy 91.67 m, center endpoint error 143.05 m
+Branches: energy 81.86 m, center endpoint error 143.05 m
+Halfway: energy 85.88 m, center endpoint error 155.41 m
+MPPI: energy 78.88 m, center endpoint error 144.17 m
+January 6–8
+All: 18201 reports, mean Kalman 18.76 m, corrected 15.57 m, coverage 96.31%, mean radius 67.54 m
+Moving: 9552 reports, mean Kalman 27.19 m, corrected 21.12 m, coverage 96.68%, mean radius 73.06 m
+Slow: 8649 reports, mean Kalman 9.45 m, corrected 9.45 m, coverage 95.91%, mean radius 61.44 m
+Matched: 8904, median minimum ESS 30.2
+Straight: energy 155.95 m, center endpoint error 260.37 m
+Pooled: energy 94.77 m, center endpoint error 146.41 m
+Branches: energy 89.64 m, center endpoint error 146.41 m
+Halfway: energy 104.50 m, center endpoint error 177.51 m
+MPPI: energy 85.88 m, center endpoint error 145.93 m
+Multiple branches: 3945, median minimum ESS 26.6
+Straight: energy 134.97 m, center endpoint error 227.81 m
+Pooled: energy 99.81 m, center endpoint error 156.81 m
+Branches: energy 88.24 m, center endpoint error 156.81 m
+Halfway: energy 93.84 m, center endpoint error 169.65 m
+MPPI: energy 85.58 m, center endpoint error 157.30 m
+Seed 43: MPPI energy 85.34 m, multiple branches 85.03 m
+Seed 44: MPPI energy 85.01 m, multiple branches 84.61 m
