@@ -98,13 +98,13 @@ def tune(port):
     return {key: value / straight for key, value in result.items()}
 
 
-def evaluate(port):
-    """Errors in meters: start, method, minute. Methods: see METHODS."""
+def evaluate(port, days=TEST):
+    """Day and segment of each start, and errors in meters: start, method, minute. Methods: see METHODS."""
     old = fit(port)
     new = update_routes(old, port)
     segment, tracks, moves, _ = table(port, LIBRARY, PAST)
     keys, errors, query, slot = [], [], [], []
-    for key, i, t, xy, truth in starts(port, TEST):
+    for key, i, t, xy, truth in starts(port, days):
         fixes = t[i-1], xy[i-1], t[i], xy[i]
         track = Tracker(old, *fixes)
         straight = xy[i] + MINUTES[:, None] * track.velocity
@@ -128,7 +128,7 @@ def evaluate(port):
     # Added after the first test run: the route forecast wherever no track is close.
     combined = np.where(matched[:, None], errors[:, 3], errors[:, 2])
     errors = np.concatenate([errors, combined[:, None]], axis=1)
-    return np.unique(keys, axis=0, return_inverse=True)[1].ravel(), errors, full, matched
+    return np.array(keys), errors, full, matched
 
 
 def interval(segment, change, draws=2000):
@@ -140,7 +140,8 @@ def interval(segment, change, draws=2000):
 
 
 def report(port):
-    segment, errors, full, matched = evaluate(port)
+    keys, errors, full, matched = evaluate(port)
+    segment = np.unique(keys, axis=0, return_inverse=True)[1].ravel()
     np.savez(f'output/similar_{port}.npz', segment=segment, errors=errors, full=full, matched=matched)
     for label, use in (('all', full | True), ('close track', matched), ('no close track', ~matched)):
         _, tracks = np.unique(segment[use], return_inverse=True)

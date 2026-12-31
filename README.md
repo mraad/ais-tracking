@@ -135,7 +135,7 @@ Each row links to the method, sample dates, limitations and reproduction steps. 
 | [Fixed times, February 14–16](docs/horizons.md) | The route forecast reduced mean error at all five lead times. |
 | [Order of a track, February 11–16](docs/unraveled.md) | Sliced transport needs the order of the positions to separate opposite courses. A position by position comparison was as good. |
 | [Two weeks of traffic, February 1–14](docs/weeks.md) | No port showed a clear change. Grid counts with course found planted changes better than sliced transport. |
-| [Similar past tracks, February 14–16](docs/similar.md) | They beat the route forecast in Houston and Miami, but not in New York or Los Angeles. |
+| [Similar past tracks, February 14–16 and 20–26](docs/similar.md) | They beat the route forecast in Houston, also for new ships. In Miami the gain came from few known ships. |
 
 ### Interpret the scores
 
