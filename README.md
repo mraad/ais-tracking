@@ -133,6 +133,8 @@ Each row links to the method, sample dates, limitations and reproduction steps. 
 | [Channel exits, February 11–13](docs/departures.md) | An exit followed 12 of 48 alerts with a predicted exit and 4 of 487 alerts without one. |
 | [Spatial validation, February 14–16](docs/spatial.md) | The baseline missed 2.6 to 3.2 times as often in areas with high predicted uncertainty. |
 | [Fixed times, February 14–16](docs/horizons.md) | The route forecast reduced mean error at all five lead times. |
+| [Order of a track, February 11–16](docs/unraveled.md) | Sliced transport needs the order of the positions to separate opposite courses. A position by position comparison was as good. |
+| [Two weeks of traffic, February 1–14](docs/weeks.md) | No port showed a clear change. Grid counts with course found planted changes better than sliced transport. |
 
 ### Interpret the scores
 

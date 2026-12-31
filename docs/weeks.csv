@@ -1,0 +1,161 @@
+port,tracks_week_1,tracks_week_2,windows_week_1,windows_week_2,method,change,amount,p_value,detected_pct
+New York,260,236,2089,1905,"sliced, positions",none,0,0.214,5.8
+New York,260,236,2089,1905,"sliced, positions",northbound reversed,0.1,,5.8
+New York,260,236,2089,1905,"sliced, positions",northbound reversed,0.2,,5.8
+New York,260,236,2089,1905,"sliced, positions",northbound reversed,0.4,,5.8
+New York,260,236,2089,1905,"sliced, positions",moved to starboard (m),50,,5.8
+New York,260,236,2089,1905,"sliced, positions",moved to starboard (m),100,,5.8
+New York,260,236,2089,1905,"sliced, positions",moved to starboard (m),200,,5.8
+New York,260,236,2089,1905,"sliced, positions",lost in the north,0.1,,7.2
+New York,260,236,2089,1905,"sliced, positions",lost in the north,0.2,,11.8
+New York,260,236,2089,1905,"sliced, positions",lost in the north,0.4,,37.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",none,0,0.264,5.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",northbound reversed,0.1,,5.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",northbound reversed,0.2,,6.5
+New York,260,236,2089,1905,"sliced, unraveled tracks",northbound reversed,0.4,,13.0
+New York,260,236,2089,1905,"sliced, unraveled tracks",moved to starboard (m),50,,5.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",moved to starboard (m),100,,5.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",moved to starboard (m),200,,5.5
+New York,260,236,2089,1905,"sliced, unraveled tracks",lost in the north,0.1,,7.2
+New York,260,236,2089,1905,"sliced, unraveled tracks",lost in the north,0.2,,12.8
+New York,260,236,2089,1905,"sliced, unraveled tracks",lost in the north,0.4,,42.0
+New York,260,236,2089,1905,grid,none,0,0.428,5.5
+New York,260,236,2089,1905,grid,northbound reversed,0.1,,5.5
+New York,260,236,2089,1905,grid,northbound reversed,0.2,,5.5
+New York,260,236,2089,1905,grid,northbound reversed,0.4,,5.2
+New York,260,236,2089,1905,grid,moved to starboard (m),50,,8.0
+New York,260,236,2089,1905,grid,moved to starboard (m),100,,36.2
+New York,260,236,2089,1905,grid,moved to starboard (m),200,,100.0
+New York,260,236,2089,1905,grid,lost in the north,0.1,,10.5
+New York,260,236,2089,1905,grid,lost in the north,0.2,,20.2
+New York,260,236,2089,1905,grid,lost in the north,0.4,,66.2
+New York,260,236,2089,1905,grid and course,none,0,0.922,4.5
+New York,260,236,2089,1905,grid and course,northbound reversed,0.1,,5.0
+New York,260,236,2089,1905,grid and course,northbound reversed,0.2,,63.7
+New York,260,236,2089,1905,grid and course,northbound reversed,0.4,,100.0
+New York,260,236,2089,1905,grid and course,moved to starboard (m),50,,8.2
+New York,260,236,2089,1905,grid and course,moved to starboard (m),100,,64.8
+New York,260,236,2089,1905,grid and course,moved to starboard (m),200,,100.0
+New York,260,236,2089,1905,grid and course,lost in the north,0.1,,7.5
+New York,260,236,2089,1905,grid and course,lost in the north,0.2,,9.2
+New York,260,236,2089,1905,grid and course,lost in the north,0.4,,41.5
+Los Angeles,110,181,403,656,"sliced, positions",none,0,0.341,3.8
+Los Angeles,110,181,403,656,"sliced, positions",northbound reversed,0.1,,3.8
+Los Angeles,110,181,403,656,"sliced, positions",northbound reversed,0.2,,3.8
+Los Angeles,110,181,403,656,"sliced, positions",northbound reversed,0.4,,3.8
+Los Angeles,110,181,403,656,"sliced, positions",moved to starboard (m),50,,4.0
+Los Angeles,110,181,403,656,"sliced, positions",moved to starboard (m),100,,3.8
+Los Angeles,110,181,403,656,"sliced, positions",moved to starboard (m),200,,3.8
+Los Angeles,110,181,403,656,"sliced, positions",lost in the north,0.1,,5.8
+Los Angeles,110,181,403,656,"sliced, positions",lost in the north,0.2,,11.8
+Los Angeles,110,181,403,656,"sliced, positions",lost in the north,0.4,,25.5
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",none,0,0.323,5.2
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",northbound reversed,0.1,,5.8
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",northbound reversed,0.2,,9.2
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",northbound reversed,0.4,,46.8
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",moved to starboard (m),50,,5.0
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",moved to starboard (m),100,,5.0
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",moved to starboard (m),200,,4.8
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",lost in the north,0.1,,5.2
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",lost in the north,0.2,,8.8
+Los Angeles,110,181,403,656,"sliced, unraveled tracks",lost in the north,0.4,,23.0
+Los Angeles,110,181,403,656,grid,none,0,0.088,4.5
+Los Angeles,110,181,403,656,grid,northbound reversed,0.1,,4.5
+Los Angeles,110,181,403,656,grid,northbound reversed,0.2,,4.5
+Los Angeles,110,181,403,656,grid,northbound reversed,0.4,,4.2
+Los Angeles,110,181,403,656,grid,moved to starboard (m),50,,4.5
+Los Angeles,110,181,403,656,grid,moved to starboard (m),100,,6.2
+Los Angeles,110,181,403,656,grid,moved to starboard (m),200,,46.8
+Los Angeles,110,181,403,656,grid,lost in the north,0.1,,3.5
+Los Angeles,110,181,403,656,grid,lost in the north,0.2,,6.8
+Los Angeles,110,181,403,656,grid,lost in the north,0.4,,14.5
+Los Angeles,110,181,403,656,grid and course,none,0,0.199,5.8
+Los Angeles,110,181,403,656,grid and course,northbound reversed,0.1,,6.5
+Los Angeles,110,181,403,656,grid and course,northbound reversed,0.2,,10.5
+Los Angeles,110,181,403,656,grid and course,northbound reversed,0.4,,86.0
+Los Angeles,110,181,403,656,grid and course,moved to starboard (m),50,,6.5
+Los Angeles,110,181,403,656,grid and course,moved to starboard (m),100,,12.2
+Los Angeles,110,181,403,656,grid and course,moved to starboard (m),200,,94.2
+Los Angeles,110,181,403,656,grid and course,lost in the north,0.1,,5.8
+Los Angeles,110,181,403,656,grid and course,lost in the north,0.2,,6.5
+Los Angeles,110,181,403,656,grid and course,lost in the north,0.4,,9.0
+Houston,425,414,6034,5905,"sliced, positions",none,0,0.010,4.8
+Houston,425,414,6034,5905,"sliced, positions",northbound reversed,0.1,,4.8
+Houston,425,414,6034,5905,"sliced, positions",northbound reversed,0.2,,4.8
+Houston,425,414,6034,5905,"sliced, positions",northbound reversed,0.4,,4.8
+Houston,425,414,6034,5905,"sliced, positions",moved to starboard (m),50,,4.8
+Houston,425,414,6034,5905,"sliced, positions",moved to starboard (m),100,,4.8
+Houston,425,414,6034,5905,"sliced, positions",moved to starboard (m),200,,4.8
+Houston,425,414,6034,5905,"sliced, positions",lost in the north,0.1,,20.0
+Houston,425,414,6034,5905,"sliced, positions",lost in the north,0.2,,99.5
+Houston,425,414,6034,5905,"sliced, positions",lost in the north,0.4,,100.0
+Houston,425,414,6034,5905,"sliced, unraveled tracks",none,0,0.011,4.8
+Houston,425,414,6034,5905,"sliced, unraveled tracks",northbound reversed,0.1,,5.5
+Houston,425,414,6034,5905,"sliced, unraveled tracks",northbound reversed,0.2,,12.5
+Houston,425,414,6034,5905,"sliced, unraveled tracks",northbound reversed,0.4,,45.2
+Houston,425,414,6034,5905,"sliced, unraveled tracks",moved to starboard (m),50,,4.8
+Houston,425,414,6034,5905,"sliced, unraveled tracks",moved to starboard (m),100,,4.8
+Houston,425,414,6034,5905,"sliced, unraveled tracks",moved to starboard (m),200,,4.8
+Houston,425,414,6034,5905,"sliced, unraveled tracks",lost in the north,0.1,,20.0
+Houston,425,414,6034,5905,"sliced, unraveled tracks",lost in the north,0.2,,99.5
+Houston,425,414,6034,5905,"sliced, unraveled tracks",lost in the north,0.4,,100.0
+Houston,425,414,6034,5905,grid,none,0,0.133,6.5
+Houston,425,414,6034,5905,grid,northbound reversed,0.1,,6.5
+Houston,425,414,6034,5905,grid,northbound reversed,0.2,,6.5
+Houston,425,414,6034,5905,grid,northbound reversed,0.4,,6.5
+Houston,425,414,6034,5905,grid,moved to starboard (m),50,,14.0
+Houston,425,414,6034,5905,grid,moved to starboard (m),100,,100.0
+Houston,425,414,6034,5905,grid,moved to starboard (m),200,,100.0
+Houston,425,414,6034,5905,grid,lost in the north,0.1,,26.2
+Houston,425,414,6034,5905,grid,lost in the north,0.2,,99.8
+Houston,425,414,6034,5905,grid,lost in the north,0.4,,100.0
+Houston,425,414,6034,5905,grid and course,none,0,0.722,4.8
+Houston,425,414,6034,5905,grid and course,northbound reversed,0.1,,9.5
+Houston,425,414,6034,5905,grid and course,northbound reversed,0.2,,42.2
+Houston,425,414,6034,5905,grid and course,northbound reversed,0.4,,94.0
+Houston,425,414,6034,5905,grid and course,moved to starboard (m),50,,13.2
+Houston,425,414,6034,5905,grid and course,moved to starboard (m),100,,100.0
+Houston,425,414,6034,5905,grid and course,moved to starboard (m),200,,100.0
+Houston,425,414,6034,5905,grid and course,lost in the north,0.1,,6.0
+Houston,425,414,6034,5905,grid and course,lost in the north,0.2,,14.0
+Houston,425,414,6034,5905,grid and course,lost in the north,0.4,,97.8
+Miami,987,1088,7591,8003,"sliced, positions",none,0,0.674,6.0
+Miami,987,1088,7591,8003,"sliced, positions",northbound reversed,0.1,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",northbound reversed,0.2,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",northbound reversed,0.4,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",moved to starboard (m),50,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",moved to starboard (m),100,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",moved to starboard (m),200,,6.0
+Miami,987,1088,7591,8003,"sliced, positions",lost in the north,0.1,,6.8
+Miami,987,1088,7591,8003,"sliced, positions",lost in the north,0.2,,11.0
+Miami,987,1088,7591,8003,"sliced, positions",lost in the north,0.4,,28.0
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",none,0,0.650,6.5
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",northbound reversed,0.1,,6.8
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",northbound reversed,0.2,,6.8
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",northbound reversed,0.4,,10.2
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",moved to starboard (m),50,,6.5
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",moved to starboard (m),100,,6.5
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",moved to starboard (m),200,,6.5
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",lost in the north,0.1,,7.0
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",lost in the north,0.2,,11.2
+Miami,987,1088,7591,8003,"sliced, unraveled tracks",lost in the north,0.4,,28.0
+Miami,987,1088,7591,8003,grid,none,0,0.586,4.0
+Miami,987,1088,7591,8003,grid,northbound reversed,0.1,,4.0
+Miami,987,1088,7591,8003,grid,northbound reversed,0.2,,4.0
+Miami,987,1088,7591,8003,grid,northbound reversed,0.4,,4.0
+Miami,987,1088,7591,8003,grid,moved to starboard (m),50,,54.8
+Miami,987,1088,7591,8003,grid,moved to starboard (m),100,,100.0
+Miami,987,1088,7591,8003,grid,moved to starboard (m),200,,100.0
+Miami,987,1088,7591,8003,grid,lost in the north,0.1,,6.5
+Miami,987,1088,7591,8003,grid,lost in the north,0.2,,13.0
+Miami,987,1088,7591,8003,grid,lost in the north,0.4,,46.5
+Miami,987,1088,7591,8003,grid and course,none,0,0.498,3.5
+Miami,987,1088,7591,8003,grid and course,northbound reversed,0.1,,4.8
+Miami,987,1088,7591,8003,grid and course,northbound reversed,0.2,,16.8
+Miami,987,1088,7591,8003,grid and course,northbound reversed,0.4,,95.8
+Miami,987,1088,7591,8003,grid and course,moved to starboard (m),50,,84.2
+Miami,987,1088,7591,8003,grid and course,moved to starboard (m),100,,100.0
+Miami,987,1088,7591,8003,grid and course,moved to starboard (m),200,,100.0
+Miami,987,1088,7591,8003,grid and course,lost in the north,0.1,,5.5
+Miami,987,1088,7591,8003,grid and course,lost in the north,0.2,,11.0
+Miami,987,1088,7591,8003,grid and course,lost in the north,0.4,,48.5
