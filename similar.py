@@ -2,22 +2,20 @@
 import csv
 import sys
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import replace
 from itertools import product
 
 import numpy as np
 
 from engine import Tracker
 from forecast_data import observed_positions, split_segments
-from horizons import centers
-from paths import MINUTES, library, observed_path
-from policy import reliable, route_scores
+from horizons import centers, update_routes
+from paths import MINUTES, observed_path
 from replay_engine import fit
 from study_data import load_february
 
 PORTS = 'New York', 'Los Angeles', 'Houston', 'Miami'
 
-LIBRARY, RECENT, TEST = range(1, 11), range(11, 14), range(14, 17)
+LIBRARY, TEST = range(1, 11), range(14, 17)
 TUNE_LIBRARY, TUNE = range(1, 7), range(7, 10)
 PASTS = 2, 5, 10, 20  # minutes of track to compare
 COUNTS = 1, 3, 5, 10  # similar tracks, at most one per segment
@@ -103,9 +101,7 @@ def tune(port):
 def evaluate(port):
     """Errors in meters: start, method, minute. Methods: see METHODS."""
     old = fit(port)
-    history = library([load_february(port, day) for day in LIBRARY])
-    allow = reliable([route_scores(history, load_february(port, day), old.controls) for day in RECENT])
-    new = replace(old, history=history, allow=allow)
+    new = update_routes(old, port)
     segment, tracks, moves, _ = table(port, LIBRARY, PAST)
     keys, errors, query, slot = [], [], [], []
     for key, i, t, xy, truth in starts(port, TEST):

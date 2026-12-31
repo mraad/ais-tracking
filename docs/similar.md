@@ -35,7 +35,7 @@ If no track is within 100 m, the method predicts straight motion. If the vessel 
 
 The five minutes, ten tracks and 100 m were chosen on February 7–9 with a library of February 1–6. The first range of settings put the best limit at its edge, so a second range of smaller limits was run before the test.
 
-All methods use the same starts and the same scoring as [the route forecast](horizons.md). The New York scores of the January 2020 version match that page. The route forecast uses the last two fixes. Similar tracks use five minutes, so the comparison is between complete methods, not between equal inputs.
+All methods use the same starts and the same scoring as [the route forecast](horizons.md). The New York scores of the February 2023 version match that page, which used January 2020 history before this study. The route forecast uses the last two fixes. Similar tracks use five minutes, so the comparison is between complete methods, not between equal inputs.
 
 ## Combine both
 

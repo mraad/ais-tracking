@@ -78,9 +78,9 @@ This project uses Automatic Identification System (AIS) reports to forecast vess
 
 **Use this project for offline research only.** The reports give measured positions. The true positions are unknown. A change alert cannot identify the cause of a change or establish vessel intent.
 
-<img src="docs/horizons.png" width="640" alt="Mean position error increases with forecast time. At five minutes the route forecast has a mean error of 166.88 m. Straight motion has a mean error of 255.31 m.">
+<img src="docs/horizons.png" width="640" alt="Mean position error increases with forecast time. At five minutes the route forecast has a mean error of 153.73 m. Straight motion has a mean error of 255.31 m.">
 
-In New York Harbor, the route forecast reduced the mean five-minute error by 88.43 m. The test used 8,278 windows from February 14–16, 2023. The five-minute circle contained 94.55% of the reference positions. The [forecast guide](docs/horizons.md) gives the results for each minute.
+In New York Harbor, the route forecast reduced the mean five-minute error by 101.58 m. The test used 8,278 windows from February 14–16, 2023. The five-minute circle contained 95.53% of the reference positions. The [forecast guide](docs/horizons.md) gives the results for each minute.
 
 ## Nine-port validation
 
