@@ -18,7 +18,8 @@ def load_february(name, day):
         return data[name]
 
 
-def archive_tracks(day, month=1):
+def archive_tracks(day, month=1, *, identity=False):
+    """Tracks per region. With ``identity``, the only extra column is the vessel identifier: keep it out of the tables."""
     stamp = date(2023, month, day)
     stem = f'AIS_{stamp:%Y_%m_%d}'
     boxes = dict(BOXES)
@@ -44,6 +45,8 @@ def archive_tracks(day, month=1):
             for name, (w, s, e, n) in BOXES.items():
                 if w <= lon <= e and s <= lat <= n:
                     selected[name].append([*r[:4], r[6] or 'nan', r[10]])
+    if identity:
+        selected = {name: [[*r[:4], r[0]] for r in rows] for name, rows in selected.items()}
     return {name: list(tracks(rows, stamp, boxes[name])) for name, rows in selected.items()}
 
 

@@ -18,7 +18,7 @@ A simple forecast assumes the ship will keep moving straight at the same speed. 
 
 <img src="horizons.png" width="560" alt="Average forecast errors increase over five minutes. Using past routes gives smaller errors at every minute.">
 
-In a [three-day New York Harbor study](horizons.md), the straight-line prediction was off by 255 metres on average after five minutes. Using past routes brought that down to 167 metres, an improvement of about 88 metres.
+In a [three-day New York Harbor study](horizons.md), the straight-line prediction was off by 255 metres on average after five minutes. Using past routes brought that down to 154 metres, an improvement of about 102 metres.
 
 ## When the whole group turns
 

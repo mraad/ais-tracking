@@ -17,7 +17,7 @@ Use this guide to select input files and check derived tables. The [simulation](
 | New York tracker | January 2020 history, February 7–10, 2023 archives and channel polygons | [Tracker procedure](engine.md#reproduce-the-archive-replay) |
 | Channel exits | New York tracker inputs and February 11–13, 2023 archives | [Exit study](departures.md) |
 | Spatial comparison | January 2020 history and February 1–16, 2023 tables | [Spatial procedure](spatial.md#reproduce-the-comparison) |
-| Fixed-time export | January 2020 history, channel polygons and February 7–9 and 11–16, 2023 tables | [Export procedure](horizons.md#run-the-archive-example) |
+| Fixed-time export | January 2020 history, channel polygons and February 1–16, 2023 tables | [Export procedure](horizons.md#run-the-archive-example) |
 
 The January 2020 preparation program reads all seven CSV files. Some studies use only the first two or five tables. The Miami history covers all vessel types. The other three regions use cargo and tanker reports.
 

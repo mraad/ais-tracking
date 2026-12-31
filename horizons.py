@@ -1,5 +1,6 @@
 """Forecast New York Harbor positions at fixed times from the last two fixes."""
 import csv
+from dataclasses import replace
 from pathlib import Path
 
 import numpy as np
@@ -7,7 +8,8 @@ import numpy as np
 from engine import Tracker
 from forecast_data import observed_positions, split_segments
 from harbor import unproject
-from paths import MINUTES, observed_path
+from paths import MINUTES, library, observed_path
+from policy import reliable, route_scores
 from replay_engine import fit
 from study_data import load_february
 
@@ -18,6 +20,13 @@ def centers(proposal):
         return None
     paths = proposal.channel if proposal.channel is not None else proposal.free
     return np.average(paths, axis=0, weights=proposal.weights)
+
+
+def update_routes(settings, name='New York'):
+    """Use routes from February 1-10. Select the support groups on February 11-13."""
+    history = library([load_february(name, day) for day in range(1, 11)])
+    scores = [route_scores(history, load_february(name, day), settings.controls) for day in range(11, 14)]
+    return replace(settings, history=history, allow=reliable(scores))
 
 
 def segments(day):
@@ -71,7 +80,7 @@ def export(settings, tracks, radius, path):
 
 
 def main():
-    settings = fit()
+    settings = update_routes(fit())
     past = np.vstack([errors(settings, segments(d)) for d in range(11,14)])
     radius = np.quantile(past[:,1], .95, axis=0)
     test = np.vstack([errors(settings, segments(d)) for d in range(14,17)])

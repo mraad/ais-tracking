@@ -1,0 +1,21 @@
+port,history,windows,tracks,method,opposite_pct,median_m,mean_m,change_low_m,change_high_m
+New York,2621,1581,187,straight ahead,,1015,1359,408,650
+New York,2621,1581,187,"sliced, no order",32.1,847,1892,921,1222
+New York,2621,1581,187,"sliced, lifted by time",0.9,519,830,-3,14
+New York,2621,1581,187,"sliced, lifted by distance",2.8,519,819,-40,29
+New York,2621,1581,187,position by position,0.7,518,825,0,0
+Los Angeles,556,637,172,straight ahead,,1091,1284,-5,285
+Los Angeles,556,637,172,"sliced, no order",39.4,1227,1744,466,736
+Los Angeles,556,637,172,"sliced, lifted by time",4.3,733,1150,-12,13
+Los Angeles,556,637,172,"sliced, lifted by distance",8.6,747,1159,-31,56
+Los Angeles,556,637,172,position by position,3.8,732,1149,0,0
+Houston,7713,4864,362,straight ahead,,796,1145,625,700
+Houston,7713,4864,362,"sliced, no order",46.2,1122,3696,3044,3369
+Houston,7713,4864,362,"sliced, lifted by time",0.3,282,488,3,10
+Houston,7713,4864,362,"sliced, lifted by distance",0.6,266,484,-8,15
+Houston,7713,4864,362,position by position,0.2,280,482,0,0
+Miami,9554,6376,905,straight ahead,,809,1200,-256,-63
+Miami,9554,6376,905,"sliced, no order",39.4,1629,2454,993,1198
+Miami,9554,6376,905,"sliced, lifted by time",2.1,922,1378,10,26
+Miami,9554,6376,905,"sliced, lifted by distance",5.1,831,1378,-5,43
+Miami,9554,6376,905,position by position,1.8,907,1360,0,0

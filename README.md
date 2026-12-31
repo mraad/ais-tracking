@@ -78,9 +78,9 @@ This project uses Automatic Identification System (AIS) reports to forecast vess
 
 **Use this project for offline research only.** The reports give measured positions. The true positions are unknown. A change alert cannot identify the cause of a change or establish vessel intent.
 
-<img src="docs/horizons.png" width="640" alt="Mean position error increases with forecast time. At five minutes the route forecast has a mean error of 166.88 m. Straight motion has a mean error of 255.31 m.">
+<img src="docs/horizons.png" width="640" alt="Mean position error increases with forecast time. At five minutes the route forecast has a mean error of 153.73 m. Straight motion has a mean error of 255.31 m.">
 
-In New York Harbor, the route forecast reduced the mean five-minute error by 88.43 m. The test used 8,278 windows from February 14–16, 2023. The five-minute circle contained 94.55% of the reference positions. The [forecast guide](docs/horizons.md) gives the results for each minute.
+In New York Harbor, the route forecast reduced the mean five-minute error by 101.58 m. The test used 8,278 windows from February 14–16, 2023. The five-minute circle contained 95.53% of the reference positions. The [forecast guide](docs/horizons.md) gives the results for each minute.
 
 ## Nine-port validation
 
@@ -133,6 +133,9 @@ Each row links to the method, sample dates, limitations and reproduction steps. 
 | [Channel exits, February 11–13](docs/departures.md) | An exit followed 12 of 48 alerts with a predicted exit and 4 of 487 alerts without one. |
 | [Spatial validation, February 14–16](docs/spatial.md) | The baseline missed 2.6 to 3.2 times as often in areas with high predicted uncertainty. |
 | [Fixed times, February 14–16](docs/horizons.md) | The route forecast reduced mean error at all five lead times. |
+| [Order of a track, February 11–16](docs/unraveled.md) | Sliced transport needs the order of the positions to separate opposite courses. A position by position comparison was as good. |
+| [Two weeks of traffic, February 1–14](docs/weeks.md) | No port showed a clear change. Grid counts with course found planted changes better than sliced transport. |
+| [Similar past tracks, February 14–16 and 20–26](docs/similar.md) | They beat the route forecast in Houston, also for new ships. In Miami the gain came from few known ships. |
 
 ### Interpret the scores
 

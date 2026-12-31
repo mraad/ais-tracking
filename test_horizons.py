@@ -8,7 +8,7 @@ import numpy as np
 
 from engine import Settings, Tracker
 from forecast_data import from_tracks
-from horizons import centers, errors, export
+from horizons import centers, errors, export, update_routes
 
 
 class HorizonTest(unittest.TestCase):
@@ -47,6 +47,14 @@ class HorizonTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'No complete moving windows'):
                 errors(self.settings, [(t, xy)])
             plan.assert_not_called()
+
+    def test_routes_use_only_days_before_the_test(self):
+        day = from_tracks([(None, self.t, self.xy)])
+        with patch('horizons.load_february', return_value=day) as load:
+            updated = update_routes(self.settings, 'Houston')
+        self.assertEqual([call.args for call in load.call_args_list], [('Houston', d) for d in range(1, 14)])
+        self.assertGreater(len(updated.history[0]), len(self.settings.history[0]))
+        np.testing.assert_array_equal(updated.scales, self.settings.scales)
 
     def test_ineligible_gap(self):
         track = Tracker(self.settings, 0, [0,0], 121, [242,0])
