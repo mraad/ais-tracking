@@ -12,6 +12,8 @@ In the vessel simulation, the individual detector issued 245 alerts in 500 group
 
 **Research status.** The pilot measures decisions on known simulated events. In the [matched calibration experiment](docs/matched-trial.md), all three detectors met the quiet alert tolerance. Across six fits at noise correlation 0.5, the combined detector gained 11.33 percentage points on isolated vessel turns and lost 5.92 points on coordinated turns. The county results showed the same trade-off. The [paired bootstrap](docs/uncertainty.pdf) uses the first fit and includes threshold uncertainty. All eight coordinated intervals fell below the proposed two-point loss limit. Confirmation remains on hold. The historical AIS and economic records do not supply independent event labels. The forecasting studies remain available as supporting evidence.
 
+[The five-ship experiment](https://thunderheadxpler.blogspot.com/2026/12/did-ship-turn-or-did-i-move-dots.html) shows why a shared position error and a coordinated turn can produce the same alerts.
+
 ## Which vessel changed?
 
 At noise correlation 0.8, the combined detector flagged 67.11% of vessels that turned alone. It also flagged 66.12% of vessels that kept their course when all four peers turned. The [chart comparison and replay](docs/chart-trial.md) explains why a detector can identify disagreement and still flag the wrong vessel.
